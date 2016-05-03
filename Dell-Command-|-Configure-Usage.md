@@ -16,10 +16,10 @@ Deploy Dell Command | Configure to your endpoints as the first step.
 
 In order for the analyses in the next step to begin retrieving data you must push the configuration probe as a policy action.
 
-The probe is: *Fixlet: Invoke - Dell Command | Configure Probe - Windows*
+The probe is: **Fixlet: Invoke - Dell Command | Configure Probe - Windows**
 
 This should be actioned to run an unlimited number of times with a delay of however long you find the age of the data to be acceptable (typically once a day is fine).
 
 ### Enable the Dell Command | Configure analyses
 
-Enable the *Analysis: BIOS - Dell - Windows* to begin collecting data on machines that have run the configuration probe.
+Enable the **Analysis: BIOS - Dell - Windows** to begin collecting data on machines that have run the configuration probe.
