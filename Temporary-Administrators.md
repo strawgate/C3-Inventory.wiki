@@ -11,9 +11,16 @@ The temporary administrator features of C3-Inventory allow the provisioning and 
 
 The **Analysis: Temporary Administrators - Windows** should be activated to provide information on the current and previous temporary administrators on a machine.
 
+This will provide two properties:
+
+1. Current administrators granted temporary rights
+1. Users previously granted temporary rights (and now expired)
+
 ### Add users to Administrators Group Temporarily
 
 The **Fixlet: Invoke - Add Current User to Administrators Temporarily - Windows** can be used to grant a user temporary administrative privileges.
+
+This Fixlet has a number of actions available that determine the expiration date and time of the users administrative rights anywhere from 1 hour to 5 days.
 
 ## Offer Temporary Administrative Privileges
 
