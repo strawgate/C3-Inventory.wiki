@@ -25,6 +25,8 @@ This should be actioned to run an unlimited number of times with a delay of howe
 
 Enable the **Analysis: Dell Command | Update - Windows** to begin collecting data on machines that have run the Driver probe.
 
+Using this analysis you can review all the different types and severities of available drivers.
+
 ### Use the Dell Command | Update Update Driver
 
 Once you are sure that you are ready to update drivers you can use the Update Driver fixlet to actually run Dell Command | Update. *NOTE:* This bypasses the BigFix relay infrastructure and the endpoints will download driver packages directlry from Dell.
